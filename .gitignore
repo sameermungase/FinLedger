@@ -1,1 +1,17 @@
 .idea/
+.data-engineering-lab/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Raw and sampled datasets
+data/raw/
+data/sample/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
